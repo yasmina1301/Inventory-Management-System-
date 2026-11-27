@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="Inventory Management System V1/Inventory Management System V1.vcxproj" Id="054c5927-6ef2-4e8b-9a44-7b2a51e89cdf" />
+  <Project Path="InventoryTestsV1/InventoryTestsV1.vcxproj" Id="44c2d1f2-8ec7-416a-899e-53b233d18706" />
+</Solution>

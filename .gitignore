@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+# Temporary files
+*.tmp
+*.log
+
+# Visual Studio generated files
+*.VC.db
+*.VC.VC.opendb
+
+# NuGet
+packages/
+*.nupkg
